@@ -116,7 +116,7 @@ filesystem                                     2025.10.12-1                     
 findutils                                      4.11.0-1                         alpm                           
 flac                                           1.5.0-1                          alpm                           
 fontconfig                                     2:2.18.4-1                       alpm                           
-foot                                           1.28.0-2                         alpm                           
+foot                                           1.29.0-2                         alpm                           
 forms                                          1.1-preview 2006-05-04 11:55:37  java-archive                   
 framework                                      UNKNOWN                          java-archive                   
 freetype2                                      2.15.0-1                         alpm                           
@@ -495,14 +495,14 @@ perl                                           10.0.0                           
 perl                                           5.44.0-1                         alpm                           
 perl-error                                     0.17032-1                        alpm                           
 perl-mailtools                                 2.22-3                           alpm                           
-perl-timedate                                  2.38-1                           alpm                           
+perl-timedate                                  2.39-1                           alpm                           
 pgp                                            1.86                             java-archive                   
 php                                            10.0.0                           npm                            
 pinentry                                       1.3.3-1                          alpm                           
 pip                                            26.2.2                           python                         
 pixman                                         0.46.4-1                         alpm                           
 plexus-utils                                   3.6.1                            java-archive                   
-polkit                                         128-1                            alpm                           
+polkit                                         128-2                            alpm                           
 poppler                                        26.12.0-1                        alpm                           
 popt                                           1.19-2                           alpm                           
 powershell                                     10.0.0                           npm                            
