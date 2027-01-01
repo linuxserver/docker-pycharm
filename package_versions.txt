@@ -78,7 +78,7 @@ cups-filters                                   2.0.1-3                          
 curl                                           8.24.0-1                         alpm                           
 dart                                           10.0.0                           npm                            
 datetime                                       UNKNOWN                          java-archive                   
-dav1d                                          1.5.5-1                          alpm                           
+dav1d                                          1.6.0-1                          alpm                           
 db5.3                                          5.3.28-7                         alpm                           
 dbus                                           1.16.6-1                         alpm                           
 dbus-broker                                    37-3                             alpm                           
@@ -108,14 +108,14 @@ erlang-ls                                      0.0.46                           
 exempi                                         2.6.6-3                          alpm                           
 expat                                          2.11.0-1                         alpm                           
 fastutil                                       8.5.18                           java-archive                   
-fcft                                           3.3.3-1                          alpm                           
+fcft                                           3.4.1-2                          alpm                           
 fest-reflect                                   1.4.1                            java-archive  (+1 duplicate)   
 fest-util                                      1.2.5                            java-archive  (+1 duplicate)   
 file                                           5.48-1                           alpm                           
 filesystem                                     2025.10.12-1                     alpm                           
 findutils                                      4.11.0-1                         alpm                           
 flac                                           1.5.0-2                          alpm                           
-fontconfig                                     2:2.18.4-1                       alpm                           
+fontconfig                                     2:2.19.0-1                       alpm                           
 foot                                           1.29.0-2                         alpm                           
 forms                                          1.1-preview 2006-05-04 11:55:37  java-archive                   
 framework                                      UNKNOWN                          java-archive                   
@@ -136,7 +136,7 @@ git                                            2.98.0-1                         
 git-base                                       10.0.0                           npm                            
 glib-networking                                1:2.90.1-1                       alpm                           
 glib2                                          2.90.3-1                         alpm                           
-glibc                                          2.44+r95+ga19add984c22-1         alpm                           
+glibc                                          2.44+r118+gac9a357efef1-1        alpm                           
 glu                                            9.0.3-3                          alpm                           
 glycin                                         2.2.6-2                          alpm                           
 gmp                                            6.3.0-3                          alpm                           
@@ -321,7 +321,7 @@ libhwasan                                      16.2.1+r23+gd564253eb6c8-1       
 libice                                         1.1.2-1                          alpm                           
 libidn2                                        2.3.8-1                          alpm                           
 libinput                                       1.33.1-1                         alpm                           
-libjpeg-turbo                                  3.2.1-1                          alpm                           
+libjpeg-turbo                                  3.2.2-1                          alpm                           
 libjxl                                         0.13.0-1                         alpm                           
 libksba                                        1.8.1-1                          alpm                           
 libldap                                        2.7.2-3                          alpm                           
@@ -334,11 +334,11 @@ libnfnetlink                                   1.0.2-2                          
 libnftnl                                       1.3.2-1                          alpm                           
 libnghttp2                                     1.72.0-1                         alpm                           
 libnghttp3                                     1.20.0-1                         alpm                           
-libngtcp2                                      1.27.0-1                         alpm                           
+libngtcp2                                      1.27.1-1                         alpm                           
 libnl                                          3.12.0-2                         alpm                           
 libnotify                                      0.8.9-1                          alpm                           
 libnsl                                         2.0.1-2                          alpm                           
-libnvme                                        1.17-1                           alpm                           
+libnvme                                        1.17.1-1                         alpm                           
 libobjc                                        16.2.1+r23+gd564253eb6c8-1       alpm                           
 libogg                                         1.3.6-1                          alpm                           
 libp11-kit                                     0.26.6-1                         alpm                           
@@ -359,7 +359,7 @@ libsecret                                      0.21.8.2-1                       
 libsm                                          1.2.6-1                          alpm                           
 libsndfile                                     1.2.2-4                          alpm                           
 libsoup3                                       3.8.2-1                          alpm                           
-libssh2                                        1.11.1-8                         alpm                           
+libssh2                                        1.11.1-9                         alpm                           
 libstdc++                                      16.2.1+r23+gd564253eb6c8-1       alpm                           
 libstemmer                                     3.2.1-1                          alpm                           
 libsysprof-capture                             51.0-1                           alpm                           
@@ -371,7 +371,7 @@ libtirpc                                       1.3.8-1                          
 libtsan                                        16.2.1+r23+gd564253eb6c8-1       alpm                           
 libubsan                                       16.2.1+r23+gd564253eb6c8-1       alpm                           
 libunistring                                   1.5-1                            alpm                           
-libunwind                                      1.8.3-1                          alpm                           
+libunwind                                      1.8.4-1                          alpm                           
 liburing                                       2.15-1                           alpm                           
 libusb                                         1.0.30-1                         alpm                           
 libutempter                                    1.2.3-1                          alpm                           
@@ -529,10 +529,11 @@ reflect                                        2.4.21-RC                        
 reflectasm                                     1.11.9                           java-archive                   
 resolver                                       1.2                              java-archive                   
 restructuredtext                               10.0.0                           npm                            
+resvg                                          0.51.0-1                         alpm                           
 rhino                                          1.7.15.1                         java-archive                   
 roots                                          2.0.8                            java-archive                   
 rpc                                            2.0.1                            java-archive                   
-rsync                                          3.5.2-3                          alpm                           
+rsync                                          3.5.3-1                          alpm                           
 ruby                                           10.0.0                           npm                            
 rust                                           10.0.0                           npm                            
 scss                                           10.0.0                           npm                            
@@ -564,8 +565,8 @@ streamex                                       0.8.4                            
 sudo                                           1.9.17.p2-7                      alpm                           
 swift                                          10.0.0                           npm                            
 swing                                          UNKNOWN                          java-archive  (+2 duplicates)  
-systemd                                        263-1                            alpm                           
-systemd-libs                                   263-1                            alpm                           
+systemd                                        263-2                            alpm                           
+systemd-libs                                   263-2                            alpm                           
 tar                                            1.35-5                           alpm                           
 terminal-completion-spec                       UNKNOWN                          java-archive                   
 terraform                                      2.39.2                           npm                            
@@ -590,8 +591,8 @@ validation                                     UNKNOWN                          
 vb                                             10.0.0                           npm                            
 velocity-engine-core                           2.4.1                            java-archive                   
 verifier                                       UNKNOWN                          java-archive                   
-vim                                            9.2.1571-1                       alpm                           
-vim-runtime                                    9.2.1571-1                       alpm                           
+vim                                            9.2.1629-1                       alpm                           
+vim-runtime                                    9.2.1629-1                       alpm                           
 volume_key                                     0.3.12-12                        alpm                           
 vscode-bazel                                   0.14.0                           npm                            
 vscode-bicep                                   0.0.0-placeholder                npm                            
@@ -623,7 +624,7 @@ xclip                                          0.13-6                           
 xdg-utils                                      1.2.1-2                          alpm                           
 xdotool                                        4.20260303.1-1                   alpm                           
 xerces                                         2.12.2                           java-archive                   
-xfce4-terminal                                 1.2.0-1                          alpm                           
+xfce4-terminal                                 1.2.1-1                          alpm                           
 xfconf                                         4.20.0-2                         alpm                           
 xkeyboard-config                               2.49-1                           alpm                           
 xml                                            10.0.0                           npm                            
@@ -641,7 +642,7 @@ xorg-xset                                      1.2.6-1                          
 xorg-xwininfo                                  1.1.7-1                          alpm                           
 xorgproto                                      2026.1-1                         alpm                           
 xsel                                           1.2.1-2                          alpm                           
-xterm                                          414-1                            alpm                           
+xterm                                          415-1                            alpm                           
 xxhash                                         0.8.4-1                          alpm                           
 xz                                             1.12                             java-archive                   
 xz                                             5.8.5-1                          alpm                           
